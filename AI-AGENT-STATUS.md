@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-portage
 - **Description:** Gentoo Portage package management compatibility layer with ebuild support, USE flags, and source-based compilation
-- **Implementation:** Rust crate — 2 source file(s), ~84 LOC
+- **Implementation:** Rust crate — 3 source file(s), ~511 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** portage: ebuild atoms, emerge dep parsing, /var/db/pkg loader (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
