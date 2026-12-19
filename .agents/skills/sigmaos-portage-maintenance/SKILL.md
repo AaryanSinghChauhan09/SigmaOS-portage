@@ -1,6 +1,6 @@
 ---
 name: sigmaos-portage-maintenance
-description: Maintain SigmaOS-portage (system): Gentoo Portage package management compatibility layer with ebuild support, USE flags, and source-based compilation
+description: "Maintain SigmaOS-portage (system): Gentoo Portage package management compatibility layer with ebuild support, USE flags, and source-based compilation"
 ---
 
 # SigmaOS-portage Maintenance & Parity Skill
