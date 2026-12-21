@@ -7,7 +7,7 @@ description = "Gentoo Portage package management compatibility layer with ebuild
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-portage"]
 depends_on = []
 
 [maturity]
