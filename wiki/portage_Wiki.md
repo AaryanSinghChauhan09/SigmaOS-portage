@@ -6,7 +6,7 @@ Gentoo Portage package management compatibility layer with ebuild support, USE f
 
 SigmaOS-portage is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `sigmaos-portage`
 
 **Depends on:** (none)
 
